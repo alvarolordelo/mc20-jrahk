@@ -6,7 +6,7 @@
 
 | Controladora | Documentação | Mapas |
 |---|---|---|
-| MC20 original — SV-YH1.2-Mcu / WA18 | [Pinagem, medições e pesquisa consolidada](controladoras/mc20-original/README.md) | [16 vias](diagramas/conector-mc20-16-vias.svg) · [8 vias](controladoras/mc20-original/conector-8-vias.svg) |
+| MC20 original — SV-YH1.2-Mcu / WA18 | [Pinagem, medições e pesquisa consolidada](controladoras/mc20-original/README.md) | [16 vias](controladoras/mc20-original/conector-16-vias.svg) · [8 vias](controladoras/mc20-original/conector-8-vias.svg) |
 | JRAHK — JR-CON-SN12G-OR-2500 | [Pinagem e ramais próprios](controladoras/jrahk/README.md) | [8 vias — sequência de trabalho](controladoras/jrahk/conector-8-vias.svg) |
 
 Os mapas da JRAHK não devem ser interpretados como equivalências da MC20. As funções pendentes e os limites de evidência estão indicados em cada pasta.
