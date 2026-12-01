@@ -6,7 +6,7 @@ Revisão 1.2, 01/12/2026. Moto Chefe Citycoco MC20, 3.000 W, 60 V nominais, cód
 
 ### 16 vias — vista frontal, trava para cima
 
-![Mapa de 16 vias](../../diagramas/conector-mc20-16-vias.svg)
+![Mapa de 16 vias](conector-16-vias.svg)
 
 | 1 F5 | 2 A4 | 3 ZL | 4 F3 | 5 Q | 6 5V | 7 GND | 8 TXD |
 |---|---|---|---|---|---|---|---|
