@@ -1,5 +1,12 @@
 # Histórico
 
+## 2.0 — 2026-12-08
+- README one-page inspirado na Saveiro Elétrica: banner, métricas, menu por âncoras e sete painéis verticais.
+- F3: registro da limitação indicada de 44 km/h em três marchas, resposta no cavalete e limites de validação.
+- Medições de resistência, diodo, rastreamento F3/TXD e CSV de 03/12.
+- Módulo RF LYX-KZ011A identificado, com mapa lógico de cinco bornes e pendências de segurança.
+- Documentação MC20/JRAHK separada preservada; referências comparativas mantidas.
+
 ## 1.2 — 2026-12-01
 - Documentação separada por controladora: MC20 original e JRAHK.
 - MC20: K2 corrigido para amarelo sólido no mapa e CSV; mapas de 8/16 vias, Hall, medições K1/K2, F3, L e SL/F6; destinos C/A3.

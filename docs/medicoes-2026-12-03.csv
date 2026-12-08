@@ -1,0 +1,39 @@
+modo,preta,vermelha,valor,unidade,unidade_testada
+resistencia,F3,5V,3.9,MOhm,avariada
+resistencia,5V,F3,5.282,MOhm,avariada
+resistencia,F3,GND,3.89,MOhm,avariada
+resistencia,GND,F3,5.284,MOhm,avariada
+diodo,F3,GND,1.816,V,avariada
+diodo,GND,F3,2.309,V,avariada
+diodo,5V,F3,1.811,V,avariada
+diodo,F3,5V,2.266,V,avariada
+resistencia,K1,5V,10,kOhm,avariada
+resistencia,5V,K1,10.01,kOhm,avariada
+resistencia,K1,GND,12.3,kOhm,avariada
+resistencia,GND,K1,12.3,kOhm,avariada
+diodo,K1,GND,1.735,V,avariada
+diodo,GND,K1,2.235,V,avariada
+diodo,5V,K1,1.707,V,avariada
+diodo,K1,5V,2.123,V,avariada
+resistencia,TXD,5V,3.725,MOhm,avariada
+resistencia,5V,TXD,5.193,MOhm,avariada
+resistencia,TXD,GND,3.724,MOhm,avariada
+resistencia,GND,TXD,5.196,MOhm,avariada
+diodo,TXD,GND,1.745–1.746,V,avariada
+diodo,GND,TXD,2.308,V,avariada
+diodo,5V,TXD,1.808,V,avariada
+diodo,TXD,5V,2.255,V,avariada
+resistencia,GND,5V,2.3,kOhm,avariada
+resistencia,5V,GND,2.296,kOhm,avariada
+resistencia,F3,TXD,14.85,MOhm,avariada
+resistencia,TXD,F3,14.54,MOhm,avariada
+diodo,TXD,F3,2.762,V,avariada
+diodo,F3,TXD,2.766,V,avariada
+resistencia,A,B_resistor,0.995,kOhm,avariada
+resistencia,B_resistor,A,0.995,kOhm,avariada
+resistencia,GND,B_resistor,5.292,MOhm,avariada
+resistencia,5V,B_resistor,5.28,MOhm,avariada
+tensao,GND,F3,-26,mV desligada inicial,boa
+tensao,GND,F3,5.02,V ligada,boa
+tensao,GND,F3,2.5,mV apos desligar,boa
+resistencia,resistor externo,resistor externo,9.9,kOhm,avulso
