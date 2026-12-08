@@ -1,0 +1,17 @@
+﻿working_pin,marking,colour,occupancy
+1,F5,,empty
+2,A4,,empty
+3,ZL,,empty
+4,F3,Red/black,occupied
+5,Q,,empty
+6,5V,,empty
+7,GND,,empty
+8,TXD,Purple,occupied
+9,F2,,empty
+10,DV,,empty
+11,K1,Blue/white,occupied
+12,K2,Yellow,occupied
+13,F4,,empty
+14,RXD,,empty
+15,C,Grey,occupied
+16,A3,Light green,occupied

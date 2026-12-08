@@ -1,5 +1,10 @@
 # Histórico
 
+## 2.0 — tradução internacional (2026-12-08)
+- Versão inglesa integral do README one-page e navegação Português / English.
+- Tradução de painéis, mapas, arquivos CSV e plano de testes; preservação dos dados originais.
+- Sem alteração das conclusões técnicas ou dos resultados medidos.
+
 ## 2.0 — 2026-12-08
 - README one-page inspirado na Saveiro Elétrica: banner, métricas, menu por âncoras e sete painéis verticais.
 - F3: registro da limitação indicada de 44 km/h em três marchas, resposta no cavalete e limites de validação.

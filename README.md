@@ -1,3 +1,5 @@
+<p align="center"><strong>Português (Brasil)</strong> &nbsp; | &nbsp; <a href="README.en.md">English</a></p>
+
 <p align="center"><img src="assets/banner.svg" alt="MC20 — engenharia reversa" width="100%"></p>
 
 <p align="center"><strong><a href="#mc20-original">MC20 ORIGINAL</a> &nbsp; / &nbsp; <a href="#engenharia-reversa">ENGENHARIA REVERSA</a> &nbsp; / &nbsp; <a href="#limitacao-de-velocidade">LIMITAÇÃO</a> &nbsp; / &nbsp; <a href="#jrahk">JRAHK</a> &nbsp; / &nbsp; <a href="#modulo-rf">MÓDULO RF</a> &nbsp; / &nbsp; <a href="#pesquisa">PESQUISA</a> &nbsp; / &nbsp; <a href="#roadmap">ROADMAP</a></strong></p>

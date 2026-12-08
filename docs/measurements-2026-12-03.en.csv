@@ -1,0 +1,39 @@
+mode,black_probe,red_probe,value,unit,tested_unit
+resistance,F3,5V,3.9,MOhm,damaged
+resistance,5V,F3,5.282,MOhm,damaged
+resistance,F3,GND,3.89,MOhm,damaged
+resistance,GND,F3,5.284,MOhm,damaged
+diode,F3,GND,1.816,V,damaged
+diode,GND,F3,2.309,V,damaged
+diode,5V,F3,1.811,V,damaged
+diode,F3,5V,2.266,V,damaged
+resistance,K1,5V,10,kOhm,damaged
+resistance,5V,K1,10.01,kOhm,damaged
+resistance,K1,GND,12.3,kOhm,damaged
+resistance,GND,K1,12.3,kOhm,damaged
+diode,K1,GND,1.735,V,damaged
+diode,GND,K1,2.235,V,damaged
+diode,5V,K1,1.707,V,damaged
+diode,K1,5V,2.123,V,damaged
+resistance,TXD,5V,3.725,MOhm,damaged
+resistance,5V,TXD,5.193,MOhm,damaged
+resistance,TXD,GND,3.724,MOhm,damaged
+resistance,GND,TXD,5.196,MOhm,damaged
+diode,TXD,GND,1.745–1.746,V,damaged
+diode,GND,TXD,2.308,V,damaged
+diode,5V,TXD,1.808,V,damaged
+diode,TXD,5V,2.255,V,damaged
+resistance,GND,5V,2.3,kOhm,damaged
+resistance,5V,GND,2.296,kOhm,damaged
+resistance,F3,TXD,14.85,MOhm,damaged
+resistance,TXD,F3,14.54,MOhm,damaged
+diode,TXD,F3,2.762,V,damaged
+diode,F3,TXD,2.766,V,damaged
+resistance,A,resistor_B,0.995,kOhm,damaged
+resistance,resistor_B,A,0.995,kOhm,damaged
+resistance,GND,resistor_B,5.292,MOhm,damaged
+resistance,5V,resistor_B,5.28,MOhm,damaged
+voltage,GND,F3,-26,mV initially off,working
+voltage,GND,F3,5.02,V powered,working
+voltage,GND,F3,2.5,mV after power-off,working
+resistance,external resistor,external resistor,9.9,kOhm,separate

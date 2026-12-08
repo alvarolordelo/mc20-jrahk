@@ -1,3 +1,5 @@
+[English — full section](../../README.en.md#rf-module) · [Português — página principal](../../README.md)
+
 # LYX-KZ011A
 
 ![Mapa lógico](conector-5-vias.svg)

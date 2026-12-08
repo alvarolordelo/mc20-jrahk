@@ -1,3 +1,5 @@
+[English — full section](../../README.en.md#jrahk) · [Português — página principal](../../README.md)
+
 # JRAHK — JR-CON-SN12G-OR-2500
 
 Revisão documental 1.2 — 01/12/2026. Etiqueta relatada: 36/48/60/72/84 V, 45 A, High/Low Electrical Level. [Referência do fabricante](https://jrahk.com/jr-con-sn12g-or-2500/).

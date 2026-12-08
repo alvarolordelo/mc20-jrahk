@@ -1,3 +1,5 @@
+[English — full section](../../README.en.md#original-mc20) · [Português — página principal](../../README.md)
+
 # MC20 original — SV-YH1.2-Mcu / WA18
 
 Revisão 2.0, 08/12/2026. Moto Chefe Citycoco MC20, 3.000 W, 60 V nominais, código 815628, MCU XCM-V NR116 2134-E (identificação do proprietário). Unidade boa e unidade avariada. Documento de investigação, não manual OEM.
