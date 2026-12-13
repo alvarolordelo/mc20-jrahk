@@ -233,6 +233,35 @@ Unidade nova, distinta da JR-CON-SN12G-OR-2500 anterior. Objetivo: reaproveitar 
 
 **Padrão de documentação:** descrição em português na primeira linha e nomenclatura original em inglês do manual na segunda, também para os próximos conectores. Confirmar as etiquetas físicas quando houver divergência.
 
+#### Referência técnica do fabricante — Wuxi Bull Technology
+
+Fonte: quatro digitalizações em cores do manual genérico Jiangsu Wuxi Bull Technology, apresentadas pelo operador em 13/12/2026. A tabela abaixo é uma síntese técnica própria, não uma reprodução integral. O fabricante abrange várias famílias de controladoras e alerta para alterações de cores, conectores e funções entre lotes. As correspondências abaixo não comprovam a pinagem física da KeAiYa-MX-12GC.
+
+| Circuito / English | Cores de referência do manual | Observação técnica |
+|---|---|---|
+| Sensores Hall / Hall Sensor | Vermelho/preto; amarelo, verde, azul; preto | Alimentação de 5 V, três sinais Hall e GND, respectivamente. |
+| Ignição / Electric Door Lock | Vermelho; laranja | Vermelho na tensão da bateria; laranja é a entrada de habilitação da controladora. |
+| Autoaprendizado / Intelligent Recognition | Dois brancos | Identificação de fases e tensão; alguns modelos limitam a janela de reconhecimento a 120 s. |
+| Acelerador / Accelerator Handle | Vermelho/branco; verde/branco; preto | Alimentação nominal 4,3 V (variantes 4,2 ou 5 V), sinal e GND. |
+| Freio baixo / Low-level Brake | Amarelo/preto; preto | Corte de tração por sinal baixo; exemplos de acionamento por GND. |
+| Freio alto / High-level Brake | Roxo | Corte de tração por nível alto; exemplo de sinal de 12 V. Não equivale à entrada de freio baixo. |
+| Ré / Reverse Gear | Azul/preto; preto | Sinal de ré e GND. |
+| Três marchas por seletor / Shift Three-speed Gear | Rosa; preto; cinza | Marcha alta, GND e marcha baixa. |
+| Três marchas sequenciais / Jog Three-speed Gear | Verde/preto; preto | Comando de mudança de marcha e GND. |
+| Piloto automático / Constant Speed Cruise Control | Azul/branco; preto | Comando de cruzeiro e GND. |
+| Painel de dados / Multiple Data Meter | Amarelo/verde | Saída de dados; protocolo não especificado. |
+| Velocímetro Hall / Hall Meter | Azul/verde | Saída de velocidade baseada em Hall; formato elétrico não especificado. |
+| Velocímetro de fase / Phase Meter | Marrom | Saída associada à fase; não presumir nível lógico seguro para o painel. |
+| Alimentação do alarme / Anti-theft Alarm Power | Vermelho; preto | Positivo e negativo. Confirmar tensão admissível do alarme da MC20. |
+| Sinais do alarme / Anti-theft Alarm Signal | Laranja; azul/vermelho; marrom/branco | Ignição, comando antifurto e sinal de fase. |
+| Motor diferencial / Special For Differential Motor | Dois verde/vermelho | Função específica; manter isolada na MC20 até identificação. |
+
+**Implicações para a adaptação:** o operador relatou que o vermelho grosso do pino A3 também segue para o ramal de ignição. Isso é coerente com o manual genérico, que distingue o positivo de alimentação da entrada laranja comutada pela chave. A continuidade de cada ramal e a tensão na unidade real ainda precisam ser medidas. A MC20 usa acessórios de 12 V conforme levantamento anterior: não alimentar diretamente com a tensão da bateria sem confirmar o conversor DC-DC e o circuito original. A saída amarela/verde de dados é candidata a investigação em relação ao TXD roxo do painel original, mas a compatibilidade de protocolo e tensão permanece desconhecida.
+
+**Sequência de validação:** com bateria isolada e energia residual descarregada, conferir continuidade, polaridade e pinagem; confirmar adequação da alimentação e da ignição; testar o motor com a roda suspensa e a scooter estabilizada, mantendo alarme e opcionais isolados; validar acelerador e corte de tração pelos freios antes de qualquer circulação. O fabricante adverte que a inversão de polaridade ou o contato de alimentação com fios de sinal pode destruir a controladora. A documentação genérica não substitui as medições no chicote.
+
+**Digitalizações:** conteúdo visual consultado; os quatro JPEGs originais ainda não estavam acessíveis para exportação ou inclusão no repositório nesta revisão. Nenhum PDF do manual foi publicado.
+
 #### Conectores B e C — próximas etapas
 
 | Conector | Progresso do levantamento físico |
