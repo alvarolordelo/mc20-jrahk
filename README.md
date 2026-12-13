@@ -283,12 +283,41 @@ Fonte: quatro digitalizações em cores do manual genérico Jiangsu Wuxi Bull Te
 
 **Digitalizações:** conteúdo visual consultado; os quatro JPEGs originais ainda não estavam acessíveis para exportação ou inclusão no repositório nesta revisão. Nenhum PDF do manual foi publicado.
 
-#### Conectores B e C — próximas etapas
+#### Conector B — 16 vias
+
+**Vista frontal dos terminais, trava para cima.** Numeração de trabalho (vista do lado dos fios espelhada). Mapeamento recuperado em 13/12/2026: pinos 1–8 da captura do diagrama anterior; pinos 9–16 da sequência corrigida pelo operador.
+
+| 1 Marrom | 2 Preto | 3 Azul/branco | 4 Rosa | 5 Cinza | 6 Vazio | 7 Preto | 8 Vermelho/branco |
+|---|---|---|---|---|---|---|---|
+| 9 Laranja | 10 Amarelo/verde | 11 Azul/cinza | **12 Roxo** | 13 Azul/preto | 14 Branco | 15 Branco/verde | 16 Vazio |
+
+| Pino | Cor observada |
+|---|---|
+| 1 | Marrom |
+| 2 | Preto |
+| 3 | Azul/branco |
+| 4 | Rosa |
+| 5 | Cinza |
+| 6 | Vazio |
+| 7 | Preto |
+| 8 | Vermelho/branco |
+| 9 | Laranja |
+| 10 | Amarelo/verde |
+| 11 | Azul/cinza |
+| 12 | Roxo |
+| 13 | Azul/preto |
+| 14 | Branco |
+| 15 | Branco/verde |
+| 16 | Vazio |
+
+**Estado:** 16/16 posições mapeadas, 14 ocupadas e 2 vazias. O pino 12 (roxo) é candidato a **freio de nível alto / High-level Brake**, conforme cor do manual genérico, que exemplifica sinal de 12 V. Função e tensão admissível nesta unidade ainda não validadas; não aplicar tensão nem repinar com base somente na cor. Não confundir com o conector da JRAHK anterior.
+
+#### Progresso dos conectores
 
 | Conector | Progresso do levantamento físico |
 |---|---|
 | A — 8 vias | 8/8 cores; validação elétrica pendente |
-| B — 16 vias | 0/16; mapeamento pendente |
+| B — 16 vias | 16/16 posições (14 fios, 2 vazias); validação elétrica pendente |
 | C — 6 vias | 0/6; mapeamento pendente |
 
 Painel original: comparar tensão e protocolo TXD com as saídas de velocímetro da nova unidade antes de conectar. Se incompatível, avaliar painel comercial compatível antes de desenvolver uma interface adicional.
