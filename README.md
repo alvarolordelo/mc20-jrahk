@@ -2,11 +2,11 @@
 
 <p align="center"><img src="assets/banner.svg" alt="MC20 — engenharia reversa" width="100%"></p>
 
-<p align="center"><strong><a href="#mc20-original">MC20 ORIGINAL</a> &nbsp; / &nbsp; <a href="#engenharia-reversa">ENGENHARIA REVERSA</a> &nbsp; / &nbsp; <a href="#limitacao-de-velocidade">LIMITAÇÃO</a> &nbsp; / &nbsp; <a href="#jrahk">JRAHK</a> &nbsp; / &nbsp; <a href="#modulo-rf">MÓDULO RF</a> &nbsp; / &nbsp; <a href="#pesquisa">PESQUISA</a> &nbsp; / &nbsp; <a href="#roadmap">ROADMAP</a></strong></p>
+<p align="center"><strong><a href="#mc20-original">MC20 ORIGINAL</a> &nbsp; / &nbsp; <a href="#engenharia-reversa">ENGENHARIA REVERSA</a> &nbsp; / &nbsp; <a href="#limitacao-de-velocidade">LIMITAÇÃO</a> &nbsp; / &nbsp; <a href="#jrahk">JRAHK</a> &nbsp; / &nbsp; <a href="#keaiya-mx-12gc">KEAIYA NOVA</a> &nbsp; / &nbsp; <a href="#modulo-rf">MÓDULO RF</a> &nbsp; / &nbsp; <a href="#pesquisa">PESQUISA</a> &nbsp; / &nbsp; <a href="#roadmap">ROADMAP</a></strong></p>
 
 <img src="assets/metas.svg" alt="3.000 W, 60 V, 44 km/h indicados e resistor interno de 1 kΩ" width="100%">
 
-*Revisão 2.0 · 08/12/2026. Resultado de 44 km/h relatado em bancada, não homologação.*
+*Revisão 2.1 · 13/12/2026. Resultado de 44 km/h relatado em bancada, não homologação.*
 
 > [!IMPORTANT]
 > Projeto de diagnóstico e documentação. As medições correspondem às unidades examinadas. Preservar sistemas de segurança e manter a velocidade conforme a classificação legal do veículo. Não confundir velocidade indicada no cavalete com velocidade real sob carga. Não energizar placas avariadas.
@@ -205,6 +205,41 @@ Confirmar fisicamente vista frontal/traseira, ocupação, cores e continuidade d
 
 
 **Histórico adicional:** houve curto no ramal de alarme em 29/11; a integridade da JRAHK permanece pendente. A adaptação foi interrompida após o incidente. Não presumir que o motor funcional no primeiro teste comprova a integridade atual. Painel original de 12 V relatado; protocolo e alimentação devem ser validados separadamente.
+
+<a id="keaiya-mx-12gc"></a>
+
+### Nova controladora — KeAiYa-MX-12GC (13/12/2026)
+
+Unidade nova, distinta da JR-CON-SN12G-OR-2500 anterior. Objetivo: reaproveitar o chicote original da MC20 e reposicionar os terminais somente após validação da pinagem, sem cortar fios.
+
+#### Conector A — 8 vias
+
+<img src="controladoras/keaiya-mx-12gc/conector-8-vias.svg" alt="Mapa de trabalho de 8 vias da nova KeAiYa-MX-12GC" width="100%">
+
+| Pino | Cor observada / manual | Função identificada no chicote e manual |
+|---|---|---|
+| 1 | Amarelo/preto | Low Level Brake — freio de nível baixo |
+| 2 | Laranja | Electric Door Lock — ignição; ramal do alarme |
+| 3 | Vermelho | Positivo da alimentação do alarme |
+| 4 | Marrom/branco (pareceu roxo/branco) | Phase Signal — provável sinal de fase do motor para o alarme |
+| 5 | Verde/preto | Seleção sequencial de marchas |
+| 6 | Azul/vermelho | Comando antifurto |
+| 7 | Verde/vermelho | Função de motor diferencial |
+| 8 | Preto | Negativo comum, com ramificações observadas no chicote |
+
+**Estado:** 8/8 cores registradas pelo operador. Funções atribuídas documentalmente, ainda sem validação elétrica nesta unidade. A numeração segue a grade de trabalho com trava para cima e terminais voltados ao observador; confirmar orientação e continuidade antes de repinar. A vista do lado dos fios é espelhada. O pino 4 foi padronizado pela nomenclatura Brown/White do manual; a continuidade até o ramal correspondente permanece pendente.
+
+**Segurança:** manter alarme e função diferencial desconectados nos testes iniciais. Não presumir que a função diferencial é acionada pelo GND. Confirmar tensões, polaridade, continuidade e compatibilidade dos freios e da ignição antes de conectar à bateria; não usar este mapa como autorização de ligação direta.
+
+#### Conectores B e C — próximas etapas
+
+| Conector | Progresso do levantamento físico |
+|---|---|
+| A — 8 vias | 8/8 cores; validação elétrica pendente |
+| B — 16 vias | 0/16; mapeamento pendente |
+| C — 6 vias | 0/6; mapeamento pendente |
+
+Painel original: comparar tensão e protocolo TXD com as saídas de velocímetro da nova unidade antes de conectar. Se incompatível, avaliar painel comercial compatível antes de desenvolver uma interface adicional.
 
 ---
 
