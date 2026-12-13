@@ -1,5 +1,9 @@
 # Histórico
 
+## 2.2 — KeAiYa, conector B (2026-12-13)
+- Consolidação das 16 posições em tabela, CSV e SVG próprios; oito correspondências documentais, quatro hipóteses, duas funções pendentes, duas vias vazias.
+- Registro dos pinos 10/12 e limites de evidência; nenhuma validação elétrica nova. Conector C permanece pendente.
+
 ## 2.0 — tradução internacional (2026-12-08)
 - Versão inglesa integral do README one-page e navegação Português / English.
 - Tradução de painéis, mapas, arquivos CSV e plano de testes; preservação dos dados originais.

@@ -199,6 +199,39 @@ Confirm front/rear orientation, occupancy, colours and continuity of the 8-pin c
 
 ---
 
+### New controller — KeAiYa-MX-12GC
+
+Separate from the old JRAHK and original MC20. Label: 36/48/60/72/84 V nominal, 31–95 V input, 40–50 A bus, 90–140 A phase; not measured values. [Portuguese full manual summary and connector A](README.md#keaiya-mx-12gc).
+
+#### Connector B — 16 pins
+
+<img src="controladoras/keaiya-mx-12gc/conector-16-vias.svg" alt="KeAiYa-MX-12GC connector B front view, latch up" width="100%">
+
+| Pin | Observed colour | Function / candidate | Evidence |
+|---|---|---|---|
+| 1 | Brown | Phase Meter | Manual — matching colour; unvalidated |
+| 2 | Black | Possible GND; branch unknown | Hypothesis — unvalidated |
+| 3 | Blue/white | Constant Speed Cruise Control | Manual — matching colour; unvalidated |
+| 4 | Pink | Shift Three-speed Gear — High | Manual — matching colour; unvalidated |
+| 5 | Grey | Shift Three-speed Gear — Low | Manual — matching colour; unvalidated |
+| 6 | Empty | Unoccupied | Empty — observed |
+| 7 | Black | Possible GND; branch unknown | Hypothesis — unvalidated |
+| 8 | Red/white | Accelerator Handle — Supply | Manual — matching colour; unvalidated |
+| 9 | Orange | Possible Electric Door Lock | Hypothesis — unvalidated |
+| 10 | Yellow/green | Multiple Data Meter | Manual — matching colour; unvalidated |
+| 11 | Blue/grey | Unidentified; not Blue/Green | Pending — no exact match |
+| 12 | Purple | High-level Brake | Manual — matching colour; unvalidated |
+| 13 | Blue/black | Reverse Gear | Manual — matching colour; unvalidated |
+| 14 | White | Possible Intelligent Recognition; pair unverified | Hypothesis — unvalidated |
+| 15 | White/green | Unidentified; not Green/White | Pending — no exact match |
+| 16 | Empty | Unoccupied | Empty — observed |
+
+16/16 physical positions recorded (14 populated, 2 empty); eight manual colour matches, four hypotheses, two unresolved wires; zero electrically validated functions. Source: generic Jiangsu Wuxi Bull Technology manual summary and operator's reported colours, December 13, 2026. Original scans unavailable. Pin 10 is a data output; protocol and amplitude unknown. Pin 12: 12 V is a manual example only. Pins 2/7 have no verified ground continuity; B9 may be ignition but the A2 branch already has that assignment. B11 Blue/Grey is not Blue/Green (Hall Meter); B15 White/Green is not Green/White (throttle signal). A single white wire does not establish a self-learning pair. Do not repin or energize from this map.
+
+Connector A: 8/8 colours recorded, electrical validation pending. Connector C: 0/6, pending; outside current scope. [Connector B CSV](controladoras/keaiya-mx-12gc/pinagem-16-vias.csv).
+
+---
+
 ## RF module
 
 <img src="assets/en/etapas/05.svg" alt="Stage 05 — RF module" width="100%">

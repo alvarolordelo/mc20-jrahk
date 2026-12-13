@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.2 — KeAiYa connector B (2026-12-13)
+- Dedicated table, CSV and SVG: eight manual colour matches, four hypotheses, two unresolved functions, two empty positions.
+- Pins 10/12 and evidence limits recorded; no new electrical validation. Connector C remains pending.
+
 [Português](CHANGELOG.md) · [English overview](README.en.md)
 
 ## 2.0 — international translation (2026-12-08)

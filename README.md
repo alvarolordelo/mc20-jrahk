@@ -6,7 +6,7 @@
 
 <img src="assets/metas.svg" alt="3.000 W, 60 V, 44 km/h indicados e resistor interno de 1 kΩ" width="100%">
 
-*Revisão 2.1 · 13/12/2026. Resultado de 44 km/h relatado em bancada, não homologação.*
+*Revisão 2.2 · 13/12/2026. Resultado de 44 km/h relatado em bancada, não homologação.*
 
 > [!IMPORTANT]
 > Projeto de diagnóstico e documentação. As medições correspondem às unidades examinadas. Preservar sistemas de segurança e manter a velocidade conforme a classificação legal do veículo. Não confundir velocidade indicada no cavalete com velocidade real sob carga. Não energizar placas avariadas.
@@ -285,39 +285,51 @@ Fonte: quatro digitalizações em cores do manual genérico Jiangsu Wuxi Bull Te
 
 #### Conector B — 16 vias
 
-**Vista frontal dos terminais, trava para cima.** Numeração de trabalho (vista do lado dos fios espelhada). Mapeamento recuperado em 13/12/2026: pinos 1–8 da captura do diagrama anterior; pinos 9–16 da sequência corrigida pelo operador.
+**Vista frontal dos terminais, trava para cima.** Numeração de trabalho (vista do lado dos fios espelhada). Pinos 1–8 recuperados da captura anterior; pinos 9–16 da sequência corrigida pelo operador.
+
+<img src="controladoras/keaiya-mx-12gc/conector-16-vias.svg" alt="Mapa de cores e funções documentais de 16 vias KeAiYa-MX-12GC" width="100%">
 
 | 1 Marrom | 2 Preto | 3 Azul/branco | 4 Rosa | 5 Cinza | 6 Vazio | 7 Preto | 8 Vermelho/branco |
 |---|---|---|---|---|---|---|---|
 | 9 Laranja | 10 Amarelo/verde | 11 Azul/cinza | **12 Roxo** | 13 Azul/preto | 14 Branco | 15 Branco/verde | 16 Vazio |
 
-| Pino | Cor observada |
-|---|---|
-| 1 | Marrom |
-| 2 | Preto |
-| 3 | Azul/branco |
-| 4 | Rosa |
-| 5 | Cinza |
-| 6 | Vazio |
-| 7 | Preto |
-| 8 | Vermelho/branco |
-| 9 | Laranja |
-| 10 | Amarelo/verde |
-| 11 | Azul/cinza |
-| 12 | Roxo |
-| 13 | Azul/preto |
-| 14 | Branco |
-| 15 | Branco/verde |
-| 16 | Vazio |
+| Pino | Cor observada | Função / English | Evidência |
+|---|---|---|---|
+| 1 | Marrom | Velocímetro de fase<br>Phase Meter | Manual — cor coincidente; não validado |
+| 2 | Preto | Possível GND; ramal a identificar<br>Possible GND; branch unknown | Hipótese — não validada |
+| 3 | Azul/branco | Piloto automático<br>Constant Speed Cruise Control | Manual — cor coincidente; não validado |
+| 4 | Rosa | Marcha alta<br>Shift Three-speed Gear — High | Manual — cor coincidente; não validado |
+| 5 | Cinza | Marcha baixa<br>Shift Three-speed Gear — Low | Manual — cor coincidente; não validado |
+| 6 | Vazio | Sem fio<br>Unoccupied | Vazio — observado |
+| 7 | Preto | Possível GND; ramal a identificar<br>Possible GND; branch unknown | Hipótese — não validada |
+| 8 | Vermelho/branco | Alimentação do acelerador<br>Accelerator Handle — Supply | Manual — cor coincidente; não validado |
+| 9 | Laranja | Possível ignição; destino a confirmar<br>Possible Electric Door Lock | Hipótese — não validada |
+| 10 | Amarelo/verde | Saída de dados para o painel<br>Multiple Data Meter | Manual — cor coincidente; não validado |
+| 11 | Azul/cinza | Não identificada; não equivale a azul/verde<br>Unidentified; not Blue/Green | Pendente — sem correspondência exata |
+| 12 | Roxo | Freio de nível alto<br>High-level Brake | Manual — cor coincidente; não validado |
+| 13 | Azul/preto | Comando de ré<br>Reverse Gear | Manual — cor coincidente; não validado |
+| 14 | Branco | Possível autoaprendizado; par não comprovado<br>Possible Intelligent Recognition; pair unverified | Hipótese — não validada |
+| 15 | Branco/verde | Não identificada; não equivale a verde/branco<br>Unidentified; not Green/White | Pendente — sem correspondência exata |
+| 16 | Vazio | Sem fio<br>Unoccupied | Vazio — observado |
 
-**Estado:** 16/16 posições mapeadas, 14 ocupadas e 2 vazias. O pino 12 (roxo) é candidato a **freio de nível alto / High-level Brake**, conforme cor do manual genérico, que exemplifica sinal de 12 V. Função e tensão admissível nesta unidade ainda não validadas; não aplicar tensão nem repinar com base somente na cor. Não confundir com o conector da JRAHK anterior.
+**Estado (13/12/2026):** 16/16 posições físicas registradas (14 ocupadas, 2 vazias); 8/14 fios com correspondência funcional de cor no manual genérico (M), 4/14 hipóteses (H), 2/14 sem identificação (P), 0/14 funções validadas eletricamente nesta unidade. O manual não é pinagem específica da KeAiYa.
+
+- Pinos 1, 3, 4, 5, 8, 10, 12 e 13: funções documentais por coincidência de cor, não resultado de teste elétrico. Pino 10 recuperado do levantamento anterior: Multiple Data Meter (saída, protocolo e amplitude desconhecidos). Pino 12: High-level Brake; 12 V é exemplo do manual, não tensão autorizada nesta unidade.
+- Pinos 2 e 7: preto é referência GND em vários circuitos do manual, mas os destinos e a continuidade entre eles e A8 não estão demonstrados. Pino 9: laranja coincide com Electric Door Lock, porém A2 já tem essa atribuição; ramificação e função B9 ainda não comprovadas.
+- Pino 11: manter azul/cinza observado, sem corrigir para azul/verde (Hall Meter). Pino 15: manter branco/verde, sem inverter para verde/branco (sinal de acelerador). Pino 14: o manual cita dois brancos para autoaprendizado; um branco isolado não comprova a função nem identifica seu par.
+- Pino 8: 4,3 V nominal e variantes 4,2/5 V no manual; tensão e polaridade reais não medidas. Pino 1: saída associada à fase, nível elétrico desconhecido.
+- Não repinar, interligar saídas, aplicar 12 V ou tensão de bateria, acionar ré, cruzeiro ou autoaprendizado por este mapa. Priorizar recuperar as quatro digitalizações e os registros anteriores; quando necessário, rastrear ramais com bateria isolada e energia residual descarregada, sem repetir medições existentes.
+
+Fonte: síntese do manual Jiangsu Wuxi Bull Technology preservada no README e cores observadas pelo operador em 13/12/2026. As digitalizações originais e a pinagem OEM específica não estavam disponíveis.
+
+[CSV específico do conector B](controladoras/keaiya-mx-12gc/pinagem-16-vias.csv)
 
 #### Progresso dos conectores
 
 | Conector | Progresso do levantamento físico |
 |---|---|
 | A — 8 vias | 8/8 cores; validação elétrica pendente |
-| B — 16 vias | 16/16 posições (14 fios, 2 vazias); validação elétrica pendente |
+| B — 16 vias | 16/16 posições; 8 referências de manual, 4 hipóteses, 2 funções pendentes, 2 vazias; 0/14 validadas eletricamente |
 | C — 6 vias | 0/6; mapeamento pendente |
 
 Painel original: comparar tensão e protocolo TXD com as saídas de velocímetro da nova unidade antes de conectar. Se incompatível, avaliar painel comercial compatível antes de desenvolver uma interface adicional.
