@@ -218,18 +218,20 @@ Unidade nova, distinta da JR-CON-SN12G-OR-2500 anterior. Objetivo: reaproveitar 
 
 | Pino | Cor observada / manual | Função identificada no chicote e manual |
 |---|---|---|
-| 1 | Amarelo/preto | Low Level Brake — freio de nível baixo |
-| 2 | Laranja | Electric Door Lock — ignição; ramal do alarme |
-| 3 | Vermelho | Positivo da alimentação do alarme |
-| 4 | Marrom/branco (pareceu roxo/branco) | Phase Signal — provável sinal de fase do motor para o alarme |
-| 5 | Verde/preto | Seleção sequencial de marchas |
-| 6 | Azul/vermelho | Comando antifurto |
-| 7 | Verde/vermelho | Função de motor diferencial |
-| 8 | Preto | Negativo comum, com ramificações observadas no chicote |
+| 1 | Amarelo/preto | **Freio de nível baixo**<br>Low-level Brake Signal |
+| 2 | Laranja | **Ignição; ramal do alarme**<br>Electric Door Lock |
+| 3 | Vermelho | **Positivo da alimentação do alarme**<br>Power+ (Anti-theft Alarm Power) |
+| 4 | Marrom/branco (pareceu roxo/branco) | **Provável sinal de fase do motor para o alarme**<br>Phase Signal |
+| 5 | Verde/preto | **Seleção sequencial de marchas**<br>Variable-speed Gear (Jog Three-speed Gear) |
+| 6 | Azul/vermelho | **Comando antifurto**<br>Anti-theft Alarm Signal |
+| 7 | Verde/vermelho | **Função de motor diferencial**<br>Special For Differential Motor |
+| 8 | Preto | **Negativo comum, com ramificações observadas no chicote**<br>GND / Power− |
 
 **Estado:** 8/8 cores registradas pelo operador. Funções atribuídas documentalmente, ainda sem validação elétrica nesta unidade. A numeração segue a grade de trabalho com trava para cima e terminais voltados ao observador; confirmar orientação e continuidade antes de repinar. A vista do lado dos fios é espelhada. O pino 4 foi padronizado pela nomenclatura Brown/White do manual; a continuidade até o ramal correspondente permanece pendente.
 
 **Segurança:** manter alarme e função diferencial desconectados nos testes iniciais. Não presumir que a função diferencial é acionada pelo GND. Confirmar tensões, polaridade, continuidade e compatibilidade dos freios e da ignição antes de conectar à bateria; não usar este mapa como autorização de ligação direta.
+
+**Padrão de documentação:** descrição em português na primeira linha e nomenclatura original em inglês do manual na segunda, também para os próximos conectores. Confirmar as etiquetas físicas quando houver divergência.
 
 #### Conectores B e C — próximas etapas
 
