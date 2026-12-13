@@ -212,6 +212,25 @@ Confirmar fisicamente vista frontal/traseira, ocupação, cores e continuidade d
 
 Unidade nova, distinta da JR-CON-SN12G-OR-2500 anterior. Objetivo: reaproveitar o chicote original da MC20 e reposicionar os terminais somente após validação da pinagem, sem cortar fios.
 
+#### Identificação da unidade — etiqueta original
+
+<img src="controladoras/keaiya-mx-12gc/foto-controladora.jpg" alt="Fotografia da controladora KeAiYa-MX-12GC do operador, com os conectores de 8, 16 e 6 vias" width="360">
+
+*Foto real da unidade, em prévia reduzida; dados da etiqueta original transcritos abaixo.*
+
+| Especificação / English | Etiqueta |
+|---|---|
+| Modelo / Model | KeAiYa-MX-12GC |
+| Tecnologia | BLDC, FOC, onda senoidal multimodo |
+| Tensão nominal / Nominal Voltage | 36 / 48 / 60 / 72 / 84 V |
+| Tensão de entrada / Input Voltage | 31–95 V |
+| Corrente máxima do barramento / Max Bus Current | 40–50 A |
+| Corrente máxima de fase / Max Phase Current | 90–140 A |
+| Ângulo de fase / Motor Phase Angle | 120° / 60° |
+| Freio / Brake | Low / High Level |
+
+Valores de etiqueta, não medições nem confirmação da parametrização específica da unidade.
+
 #### Conector A — 8 vias
 
 <img src="controladoras/keaiya-mx-12gc/conector-8-vias.svg" alt="Mapa de trabalho de 8 vias da nova KeAiYa-MX-12GC" width="100%">
@@ -233,7 +252,7 @@ Unidade nova, distinta da JR-CON-SN12G-OR-2500 anterior. Objetivo: reaproveitar 
 
 **Padrão de documentação:** descrição em português na primeira linha e nomenclatura original em inglês do manual na segunda, também para os próximos conectores. Confirmar as etiquetas físicas quando houver divergência.
 
-#### Referência técnica do fabricante — Wuxi Bull Technology
+#### Manual — referência técnica do fabricante Wuxi Bull Technology
 
 Fonte: quatro digitalizações em cores do manual genérico Jiangsu Wuxi Bull Technology, apresentadas pelo operador em 13/12/2026. A tabela abaixo é uma síntese técnica própria, não uma reprodução integral. O fabricante abrange várias famílias de controladoras e alerta para alterações de cores, conectores e funções entre lotes. As correspondências abaixo não comprovam a pinagem física da KeAiYa-MX-12GC.
 
@@ -256,9 +275,11 @@ Fonte: quatro digitalizações em cores do manual genérico Jiangsu Wuxi Bull Te
 | Sinais do alarme / Anti-theft Alarm Signal | Laranja; azul/vermelho; marrom/branco | Ignição, comando antifurto e sinal de fase. |
 | Motor diferencial / Special For Differential Motor | Dois verde/vermelho | Função específica; manter isolada na MC20 até identificação. |
 
-**Implicações para a adaptação:** o operador relatou que o vermelho grosso do pino A3 também segue para o ramal de ignição. Isso é coerente com o manual genérico, que distingue o positivo de alimentação da entrada laranja comutada pela chave. A continuidade de cada ramal e a tensão na unidade real ainda precisam ser medidas. A MC20 usa acessórios de 12 V conforme levantamento anterior: não alimentar diretamente com a tensão da bateria sem confirmar o conversor DC-DC e o circuito original. A saída amarela/verde de dados é candidata a investigação em relação ao TXD roxo do painel original, mas a compatibilidade de protocolo e tensão permanece desconhecida.
+**Implicações para a adaptação:** o operador relatou que o vermelho grosso do pino 3 do conector A (8 vias) também segue para o ramal de ignição. Isso é coerente com o manual genérico, que distingue o positivo de alimentação da entrada laranja comutada pela chave. A continuidade de cada ramal e a tensão na unidade real ainda precisam ser medidas. A MC20 usa acessórios de 12 V conforme levantamento anterior: não alimentar diretamente com a tensão da bateria sem confirmar o conversor DC-DC e o circuito original. A saída amarela/verde de dados é candidata a investigação em relação ao TXD roxo do painel original, mas a compatibilidade de protocolo e tensão permanece desconhecida.
 
 **Sequência de validação:** com bateria isolada e energia residual descarregada, conferir continuidade, polaridade e pinagem; confirmar adequação da alimentação e da ignição; testar o motor com a roda suspensa e a scooter estabilizada, mantendo alarme e opcionais isolados; validar acelerador e corte de tração pelos freios antes de qualquer circulação. O fabricante adverte que a inversão de polaridade ou o contato de alimentação com fios de sinal pode destruir a controladora. A documentação genérica não substitui as medições no chicote.
+
+**Inventário do manual:** quatro digitalizações, cada uma com duas faces lado a lado: (1) identificação do fabricante e instalação até a etapa 7; (2) etapas 8–9 e identificação dos fios; (3) esquema geral e ignição; (4) diagnóstico, freios e iluminação. A ordem definitiva deverá ser conferida com o original físico.
 
 **Digitalizações:** conteúdo visual consultado; os quatro JPEGs originais ainda não estavam acessíveis para exportação ou inclusão no repositório nesta revisão. Nenhum PDF do manual foi publicado.
 
