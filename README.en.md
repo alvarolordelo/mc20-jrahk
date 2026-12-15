@@ -201,7 +201,7 @@ Confirm front/rear orientation, occupancy, colours and continuity of the 8-pin c
 
 ### New controller — KeAiYa-MX-12GC
 
-Separate from the old JRAHK and original MC20. Label: 36/48/60/72/84 V nominal, 31–95 V input, 40–50 A bus, 90–140 A phase; not measured values. [Portuguese full manual summary and connector A](README.md#keaiya-mx-12gc).
+Separate from the old JRAHK and original MC20. Label: 36/48/60/72/84 V nominal, 31–95 V input, 40–50 A bus, 90–140 A phase; not measured values. [Scans of the manual supplied with this unit](README.md#manual-keaiya-mx-12gc) · [Connector A and Portuguese documentation](README.md#keaiya-mx-12gc).
 
 #### Connector B — 16 pins
 
@@ -226,7 +226,7 @@ Separate from the old JRAHK and original MC20. Label: 36/48/60/72/84 V nominal, 
 | 15 | White/green | Unidentified; not Green/White | Pending — no exact match |
 | 16 | Empty | Unoccupied | Empty — observed |
 
-16/16 physical positions recorded (14 populated, 2 empty); eight manual colour matches, four hypotheses, two unresolved wires; zero electrically validated functions. Source: generic Jiangsu Wuxi Bull Technology manual summary and operator's reported colours, December 13, 2026. Original scans unavailable. Pin 10 is a data output; protocol and amplitude unknown. Pin 12: 12 V is a manual example only. Pins 2/7 have no verified ground continuity; B9 may be ignition but the A2 branch already has that assignment. B11 Blue/Grey is not Blue/Green (Hall Meter); B15 White/Green is not Green/White (throttle signal). A single white wire does not establish a self-learning pair. Do not repin or energize from this map.
+16/16 physical positions recorded (14 populated, 2 empty); eight manual colour matches, four hypotheses, two unresolved wires; zero electrically validated functions. Source: the Jiangsu Wuxi Bull Technology manual supplied with the project's KeAiYa-MX-12GC and the colours reported by the owner on December 13, 2026. The [four scans shared by the owner](controladoras/keaiya-mx-12gc/manual) are available in the repository. Pin 10 is a data output; protocol and amplitude unknown. Pin 12: 12 V is a manual example only. Pins 2/7 have no verified ground continuity; B9 may be ignition but the A2 branch already has that assignment. B11 Blue/Grey is not Blue/Green (Hall Meter); B15 White/Green is not Green/White (throttle signal). A single white wire does not establish a self-learning pair. Do not repin or energize from this map.
 
 Connector A: 8/8 colours recorded, electrical validation pending. Connector C: 0/6, pending; outside current scope. [Connector B CSV](controladoras/keaiya-mx-12gc/pinagem-16-vias.csv).
 

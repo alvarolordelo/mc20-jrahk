@@ -252,9 +252,11 @@ Valores de etiqueta, não medições nem confirmação da parametrização espec
 
 **Padrão de documentação:** descrição em português na primeira linha e nomenclatura original em inglês do manual na segunda, também para os próximos conectores. Confirmar as etiquetas físicas quando houver divergência.
 
-#### Manual — referência técnica do fabricante Wuxi Bull Technology
+<a id="manual-keaiya-mx-12gc"></a>
 
-Fonte: quatro digitalizações em cores do manual genérico Jiangsu Wuxi Bull Technology, apresentadas pelo operador em 13/12/2026. A tabela abaixo é uma síntese técnica própria, não uma reprodução integral. O fabricante abrange várias famílias de controladoras e alerta para alterações de cores, conectores e funções entre lotes. As correspondências abaixo não comprovam a pinagem física da KeAiYa-MX-12GC.
+#### Manual fornecido com a KeAiYa-MX-12GC
+
+A unidade KeAiYa-MX-12GC usada neste projeto veio acompanhada do manual Jiangsu Wuxi Bull Technology, conforme confirmado pelo proprietário em 15/12/2026. O proprietário digitalizou o exemplar e compartilhou as quatro imagens em 13/12/2026. O manual descreve várias famílias de controladoras e alerta para diferenças entre lotes. A tabela abaixo resume as funções descritas no manual. As correspondências por cor ainda precisam de validação elétrica na unidade do projeto.
 
 | Circuito / English | Cores de referência do manual | Observação técnica |
 |---|---|---|
@@ -279,9 +281,12 @@ Fonte: quatro digitalizações em cores do manual genérico Jiangsu Wuxi Bull Te
 
 **Sequência de validação:** com bateria isolada e energia residual descarregada, conferir continuidade, polaridade e pinagem; confirmar adequação da alimentação e da ignição; testar o motor com a roda suspensa e a scooter estabilizada, mantendo alarme e opcionais isolados; validar acelerador e corte de tração pelos freios antes de qualquer circulação. O fabricante adverte que a inversão de polaridade ou o contato de alimentação com fios de sinal pode destruir a controladora. A documentação genérica não substitui as medições no chicote.
 
-**Inventário do manual:** quatro digitalizações, cada uma com duas faces lado a lado: (1) identificação do fabricante e instalação até a etapa 7; (2) etapas 8–9 e identificação dos fios; (3) esquema geral e ignição; (4) diagnóstico, freios e iluminação. A ordem definitiva deverá ser conferida com o original físico.
+**Digitalizações enviadas pelo proprietário**
 
-**Digitalizações:** conteúdo visual consultado; os quatro JPEGs originais ainda não estavam acessíveis para exportação ou inclusão no repositório nesta revisão. Nenhum PDF do manual foi publicado.
+1. [Fabricante e instalação](controladoras/keaiya-mx-12gc/manual/01-fabricante-e-instalacao.webp)
+2. [Instalação e identificação dos fios](controladoras/keaiya-mx-12gc/manual/02-instalacao-e-identificacao-dos-fios.webp)
+3. [Diagrama geral e ignição](controladoras/keaiya-mx-12gc/manual/03-diagrama-geral-e-ignicao.webp)
+4. [Diagnóstico, freios e iluminação](controladoras/keaiya-mx-12gc/manual/04-diagnostico-freios-e-iluminacao.webp)
 
 #### Conector B — 16 vias
 
@@ -312,7 +317,7 @@ Fonte: quatro digitalizações em cores do manual genérico Jiangsu Wuxi Bull Te
 | 15 | Branco/verde | Não identificada; não equivale a verde/branco<br>Unidentified; not Green/White | Pendente — sem correspondência exata |
 | 16 | Vazio | Sem fio<br>Unoccupied | Vazio — observado |
 
-**Estado (13/12/2026):** 16/16 posições físicas registradas (14 ocupadas, 2 vazias); 8/14 fios com correspondência funcional de cor no manual genérico (M), 4/14 hipóteses (H), 2/14 sem identificação (P), 0/14 funções validadas eletricamente nesta unidade. O manual não é pinagem específica da KeAiYa.
+**Estado (13/12/2026):** 16/16 posições físicas registradas (14 ocupadas, 2 vazias); 8/14 fios com correspondência funcional de cor no manual genérico (M), 4/14 hipóteses (H), 2/14 sem identificação (P), 0/14 funções validadas eletricamente nesta unidade. As correspondências por cor do manual que acompanha a unidade ainda precisam de validação elétrica.
 
 - Pinos 1, 3, 4, 5, 8, 10, 12 e 13: funções documentais por coincidência de cor, não resultado de teste elétrico. Pino 10 recuperado do levantamento anterior: Multiple Data Meter (saída, protocolo e amplitude desconhecidos). Pino 12: High-level Brake; 12 V é exemplo do manual, não tensão autorizada nesta unidade.
 - Pinos 2 e 7: preto é referência GND em vários circuitos do manual, mas os destinos e a continuidade entre eles e A8 não estão demonstrados. Pino 9: laranja coincide com Electric Door Lock, porém A2 já tem essa atribuição; ramificação e função B9 ainda não comprovadas.
@@ -320,7 +325,7 @@ Fonte: quatro digitalizações em cores do manual genérico Jiangsu Wuxi Bull Te
 - Pino 8: 4,3 V nominal e variantes 4,2/5 V no manual; tensão e polaridade reais não medidas. Pino 1: saída associada à fase, nível elétrico desconhecido.
 - Não repinar, interligar saídas, aplicar 12 V ou tensão de bateria, acionar ré, cruzeiro ou autoaprendizado por este mapa. Priorizar recuperar as quatro digitalizações e os registros anteriores; quando necessário, rastrear ramais com bateria isolada e energia residual descarregada, sem repetir medições existentes.
 
-Fonte: síntese do manual Jiangsu Wuxi Bull Technology preservada no README e cores observadas pelo operador em 13/12/2026. As digitalizações originais e a pinagem OEM específica não estavam disponíveis.
+Fonte: [manual fornecido com a KeAiYa-MX-12GC](#manual-keaiya-mx-12gc) e cores observadas pelo operador em 13/12/2026.
 
 [CSV específico do conector B](controladoras/keaiya-mx-12gc/pinagem-16-vias.csv)
 
