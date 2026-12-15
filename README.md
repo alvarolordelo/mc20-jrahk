@@ -32,7 +32,7 @@ Moto Chefe Citycoco MC20, 3.000 W, 60 V nominais; placa **SV-YH1.2-Mcu**, códig
 | Pino | Inscrição | Fio | Estado |
 |---|---|---|---|
 | 4 | F3 | Vermelho/preto | +5 V em aberto; comando de limite global confirmado em bancada |
-| 8 | TXD | Roxo | Fio roxo reparado no histórico; associado ao painel; protocolo pendente |
+| 8 | TXD | Roxo | Fio associado ao painel, com reparo relatado. A exibição de velocidade e marcha após o reparo ainda precisa ser confirmada. Protocolo pendente. |
 | 11 | K1 | Azul/branco | Seleção da primeira marcha medida |
 | 12 | K2 | Amarelo sólido | Seleção da terceira marcha medida; correção da v1.0 |
 | 15 | C | Cinza | Rastreado até fio roxo do alarme |

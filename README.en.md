@@ -32,7 +32,7 @@ Moto Chefe Citycoco MC20, rated 3,000 W and 60 V nominal; **SV-YH1.2-Mcu** PCB, 
 | Pin | Marking | Wire | Status |
 |---|---|---|---|
 | 4 | F3 | Red/black | +5 V open circuit; global speed-limit command confirmed on the bench |
-| 8 | TXD | Purple | Previously repaired wire; associated with the dashboard; protocol pending |
+| 8 | TXD | Purple | Wire associated with the dashboard; repair reported. Speed and gear display after the repair still need confirmation. Protocol pending. |
 | 11 | K1 | Blue/white | First-gear selection measured |
 | 12 | K2 | Solid yellow | Third-gear selection measured; correction to v1.0 |
 | 15 | C | Grey | Traced to purple alarm wire |
